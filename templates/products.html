@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% from "_macros.html" import product_card %}
+{% block title %}{% if q %}Search: {{ q }}{% elif category %}{{ category }}{% else %}All Products{% endif %}{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb small">
+      <li class="breadcrumb-item"><a href="{{ url_for('index') }}">Home</a></li>
+      <li class="breadcrumb-item"><a href="{{ url_for('products') }}">Shop</a></li>
+      {% if category %}<li class="breadcrumb-item active" aria-current="page">{{ category }}</li>{% endif %}
+    </ol>
+  </nav>
+
+  <div class="row g-4">
+    <!-- ---------------- Filters ---------------- -->
+    <aside class="col-lg-3">
+      <button class="btn btn-outline-primary w-100 d-lg-none mb-3" type="button" data-bs-toggle="collapse"
+              data-bs-target="#filters" aria-expanded="false" aria-controls="filters">
+        <i class="bi bi-funnel me-1"></i>Filters &amp; sort
+      </button>
+
+      <form id="filters" class="collapse d-lg-block ss-filters card border-0 shadow-sm p-3" action="{{ url_for('products') }}" method="get">
+        <input type="hidden" name="q" value="{{ q }}">
+
+        <h2 class="h6 fw-bold">Category</h2>
+        <div class="list-group list-group-flush mb-3">
+          <a class="list-group-item list-group-item-action px-0 {% if not category %}active-cat{% endif %}"
+             href="{{ url_for('products', **({'q': q} if q else {})) }}">All categories</a>
+          {% for c in ALL_CATEGORIES %}
+            <a class="list-group-item list-group-item-action px-0 {% if category == c %}active-cat{% endif %}"
+               href="{{ url_for('products', category=c, **({'q': q} if q else {})) }}">{{ c }}</a>
+          {% endfor %}
+        </div>
+        {% if category %}<input type="hidden" name="category" value="{{ category }}">{% endif %}
+
+        <h2 class="h6 fw-bold">Price ({{ STORE.currency }})</h2>
+        <div class="row g-2 mb-3">
+          <div class="col-6"><input type="number" min="0" class="form-control form-control-sm" name="min_price" placeholder="Min" value="{{ min_price if min_price is not none else '' }}" aria-label="Minimum price"></div>
+          <div class="col-6"><input type="number" min="0" class="form-control form-control-sm" name="max_price" placeholder="Max" value="{{ max_price if max_price is not none else '' }}" aria-label="Maximum price"></div>
+        </div>
+
+        <h2 class="h6 fw-bold">Sort by</h2>
+        <select class="form-select form-select-sm mb-3" name="sort" aria-label="Sort products">
+          {% for key, label in sort_options.items() %}
+            <option value="{{ key }}" {% if sort == key %}selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+
+        <button class="btn btn-primary w-100" type="submit">Apply</button>
+        <a class="btn btn-link w-100 mt-1" href="{{ url_for('products') }}">Reset all</a>
+      </form>
+    </aside>
+
+    <!-- ---------------- Results ---------------- -->
+    <section class="col-lg-9">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <h1 class="h4 fw-bold mb-0">
+          {% if q %}Results for “{{ q }}”{% elif category %}{{ category }}{% else %}All Products{% endif %}
+          <span class="text-muted fs-6 fw-normal">({{ total }} item{{ '' if total == 1 else 's' }})</span>
+        </h1>
+      </div>
+
+      {% if q or category or min_price is not none or max_price is not none %}
+        <div class="mb-3 d-flex flex-wrap gap-2">
+          {% if q %}<a class="badge rounded-pill text-bg-light border text-decoration-none" href="{{ url_for('products', **without(keep, 'q')) }}">Search: {{ q }} <i class="bi bi-x"></i></a>{% endif %}
+          {% if category %}<a class="badge rounded-pill text-bg-light border text-decoration-none" href="{{ url_for('products', **without(keep, 'category')) }}">{{ category }} <i class="bi bi-x"></i></a>{% endif %}
+          {% if min_price is not none %}<a class="badge rounded-pill text-bg-light border text-decoration-none" href="{{ url_for('products', **without(keep, 'min_price')) }}">Min {{ min_price|money }} <i class="bi bi-x"></i></a>{% endif %}
+          {% if max_price is not none %}<a class="badge rounded-pill text-bg-light border text-decoration-none" href="{{ url_for('products', **without(keep, 'max_price')) }}">Max {{ max_price|money }} <i class="bi bi-x"></i></a>{% endif %}
+        </div>
+      {% endif %}
+
+      {% if products %}
+        <div class="row g-4 row-cols-2 row-cols-md-3">
+          {% for p in products %}<div class="col">{{ product_card(p) }}</div>{% endfor %}
+        </div>
+
+        {% if pages > 1 %}
+          <nav class="mt-4" aria-label="Product pages">
+            <ul class="pagination justify-content-center flex-wrap">
+              <li class="page-item {% if page == 1 %}disabled{% endif %}">
+                <a class="page-link" href="{{ url_for('products', page=page - 1, **keep) }}">Previous</a>
+              </li>
+              {% for n in range(1, pages + 1) %}
+                <li class="page-item {% if n == page %}active{% endif %}">
+                  <a class="page-link" href="{{ url_for('products', page=n, **keep) }}">{{ n }}</a>
+                </li>
+              {% endfor %}
+              <li class="page-item {% if page == pages %}disabled{% endif %}">
+                <a class="page-link" href="{{ url_for('products', page=page + 1, **keep) }}">Next</a>
+              </li>
+            </ul>
+          </nav>
+        {% endif %}
+      {% else %}
+        <div class="text-center py-5">
+          <i class="bi bi-search display-3 text-muted"></i>
+          <h2 class="h5 mt-3">No products found</h2>
+          <p class="text-muted">Try a different keyword, or clear some filters.</p>
+          <a href="{{ url_for('products') }}" class="btn btn-primary">Browse all products</a>
+        </div>
+      {% endif %}
+    </section>
+  </div>
+</div>
+{% endblock %}

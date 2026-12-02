@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "brand": "AuraSound",
+    "category": "Electronics",
+    "price": 7999,
+    "original_price": 10999,
+    "rating": 3.9,
+    "reviews": 1150,
+    "stock": 45,
+    "image": "images/products/01-electronics.svg",
+    "description": "Over-ear headphones with hybrid active noise cancellation and 40-hour battery life.",
+    "highlights": [
+      "Active noise cancellation",
+      "40-hour playtime",
+      "Fast USB-C charging"
+    ],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Smartphone 128GB",
+    "brand": "NovaTech",
+    "category": "Electronics",
+    "price": 18999,
+    "original_price": 21999,
+    "rating": 4.0,
+    "reviews": 443,
+    "stock": 20,
+    "image": "images/products/02-electronics.svg",
+    "description": "6.5-inch AMOLED display, 50MP triple camera and an all-day battery.",
+    "highlights": [
+      "6.5\" AMOLED 120Hz display",
+      "50MP triple camera",
+      "5000mAh battery"
+    ],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch Series 5",
+    "brand": "PulseWear",
+    "category": "Electronics",
+    "price": 4999,
+    "original_price": 6999,
+    "rating": 4.8,
+    "reviews": 380,
+    "stock": 4,
+    "image": "images/products/03-electronics.svg",
+    "description": "Track heart rate, sleep and 100+ workouts with a bright always-on display.",
+    "highlights": [
+      "Heart-rate and SpO2 tracking",
+      "7-day battery",
+      "Water resistant to 50m"
+    ],
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Portable Bluetooth Speaker",
+    "brand": "BoomBox",
+    "category": "Electronics",
+    "price": 2499,
+    "original_price": 3299,
+    "rating": 4.3,
+    "reviews": 146,
+    "stock": 42,
+    "image": "images/products/04-electronics.svg",
+    "description": "Rugged waterproof speaker with deep bass and 12 hours of playback.",
+    "highlights": [
+      "IPX7 waterproof",
+      "12-hour battery",
+      "Stereo pairing"
+    ],
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "15.6\" Everyday Laptop",
+    "brand": "Lumina",
+    "category": "Electronics",
+    "price": 45999,
+    "original_price": 52999,
+    "rating": 4.0,
+    "reviews": 2093,
+    "stock": 10,
+    "image": "images/products/05-electronics.svg",
+    "description": "Slim 15.6-inch laptop with 16GB RAM and a 512GB SSD for work and study.",
+    "highlights": [
+      "16GB RAM / 512GB SSD",
+      "Full HD anti-glare display",
+      "Up to 10h battery"
+    ],
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Ergonomic Wireless Mouse",
+    "brand": "ClickPro",
+    "category": "Electronics",
+    "price": 799,
+    "original_price": 1199,
+    "rating": 3.8,
+    "reviews": 838,
+    "stock": 43,
+    "image": "images/products/06-electronics.svg",
+    "description": "Silent-click wireless mouse with adjustable DPI and a comfortable contoured grip.",
+    "highlights": [
+      "Silent clicks",
+      "Adjustable 800-3200 DPI",
+      "18-month battery"
+    ],
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "Mechanical Keyboard",
+    "brand": "KeyForge",
+    "category": "Electronics",
+    "price": 3299,
+    "original_price": 4199,
+    "rating": 4.5,
+    "reviews": 2256,
+    "stock": 0,
+    "image": "images/products/07-electronics.svg",
+    "description": "Tenkeyless mechanical keyboard with hot-swappable switches and RGB backlight.",
+    "highlights": [
+      "Hot-swappable switches",
+      "Per-key RGB",
+      "Detachable USB-C cable"
+    ],
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Power Bank 20000mAh",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "price": 1599,
+    "original_price": 2199,
+    "rating": 4.0,
+    "reviews": 1163,
+    "stock": 31,
+    "image": "images/products/08-electronics.svg",
+    "description": "High-capacity power bank with 22.5W fast charging and a digital display.",
+    "highlights": [
+      "20000mAh capacity",
+      "22.5W fast charging",
+      "Dual USB + USB-C"
+    ],
+    "featured": false
+  },
+  {
+    "id": 9,
+    "name": "4K Action Camera",
+    "brand": "TrailEye",
+    "category": "Electronics",
+    "price": 5499,
+    "original_price": 7499,
+    "rating": 4.8,
+    "reviews": 677,
+    "stock": 56,
+    "image": "images/products/09-electronics.svg",
+    "description": "Capture 4K/60fps video with electronic stabilisation, waterproof to 10m.",
+    "highlights": [
+      "4K 60fps video",
+      "EIS stabilisation",
+      "Waterproof to 10m"
+    ],
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "27-inch QHD Monitor",
+    "brand": "ViewMax",
+    "category": "Electronics",
+    "price": 12999,
+    "original_price": 15999,
+    "rating": 4.3,
+    "reviews": 1162,
+    "stock": 49,
+    "image": "images/products/10-electronics.svg",
+    "description": "27-inch IPS monitor with QHD resolution and a 75Hz refresh rate.",
+    "highlights": [
+      "2560x1440 IPS panel",
+      "75Hz refresh rate",
+      "Height-adjustable stand"
+    ],
+    "featured": false
+  },
+  {
+    "id": 11,
+    "name": "Classic Denim Jacket",
+    "brand": "UrbanThread",
+    "category": "Fashion",
+    "price": 2499,
+    "original_price": 3499,
+    "rating": 4.0,
+    "reviews": 1402,
+    "stock": 14,
+    "image": "images/products/11-fashion.svg",
+    "description": "Timeless mid-wash denim jacket with a comfortable regular fit.",
+    "highlights": [
+      "100% cotton denim",
+      "Regular fit",
+      "Machine washable"
+    ],
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "Cotton Crew T-Shirt (Pack of 3)",
+    "brand": "BasicLoom",
+    "category": "Fashion",
+    "price": 899,
+    "original_price": 1499,
+    "rating": 3.9,
+    "reviews": 420,
+    "stock": 11,
+    "image": "images/products/12-fashion.svg",
+    "description": "Soft combed-cotton crew-neck tees in three everyday colours.",
+    "highlights": [
+      "Combed cotton",
+      "Pre-shrunk",
+      "Pack of 3"
+    ],
+    "featured": false
+  },
+  {
+    "id": 13,
+    "name": "Slim Fit Chinos",
+    "brand": "UrbanThread",
+    "category": "Fashion",
+    "price": 1499,
+    "original_price": 2199,
+    "rating": 4.7,
+    "reviews": 1107,
+    "stock": 27,
+    "image": "images/products/13-fashion.svg",
+    "description": "Stretch-cotton chinos that look sharp at work and on weekends.",
+    "highlights": [
+      "Stretch cotton",
+      "Slim fit",
+      "Wrinkle resistant"
+    ],
+    "featured": false
+  },
+  {
+    "id": 14,
+    "name": "Lightweight Running Sneakers",
+    "brand": "StrideX",
+    "category": "Fashion",
+    "price": 2999,
+    "original_price": 4299,
+    "rating": 3.8,
+    "reviews": 1905,
+    "stock": 56,
+    "image": "images/products/14-fashion.svg",
+    "description": "Breathable mesh sneakers with cushioned soles for daily runs.",
+    "highlights": [
+      "Breathable mesh upper",
+      "Cushioned EVA sole",
+      "Slip-resistant outsole"
+    ],
+    "featured": true
+  },
+  {
+    "id": 15,
+    "name": "Genuine Leather Wallet",
+    "brand": "CraftHide",
+    "category": "Fashion",
+    "price": 799,
+    "original_price": 1299,
+    "rating": 3.9,
+    "reviews": 1574,
+    "stock": 39,
+    "image": "images/products/15-fashion.svg",
+    "description": "Slim bifold wallet with RFID protection and six card slots.",
+    "highlights": [
+      "Genuine leather",
+      "RFID blocking",
+      "6 card slots"
+    ],
+    "featured": false
+  },
+  {
+    "id": 16,
+    "name": "Aviator Sunglasses",
+    "brand": "SunVista",
+    "category": "Fashion",
+    "price": 1299,
+    "original_price": 1999,
+    "rating": 4.4,
+    "reviews": 1505,
+    "stock": 10,
+    "image": "images/products/16-fashion.svg",
+    "description": "Polarised aviator sunglasses with 100% UV400 protection.",
+    "highlights": [
+      "Polarised lenses",
+      "UV400 protection",
+      "Lightweight metal frame"
+    ],
+    "featured": false
+  },
+  {
+    "id": 17,
+    "name": "Summer Floral Dress",
+    "brand": "Bloomwear",
+    "category": "Fashion",
+    "price": 1899,
+    "original_price": 2799,
+    "rating": 4.0,
+    "reviews": 308,
+    "stock": 41,
+    "image": "images/products/17-fashion.svg",
+    "description": "Flowy knee-length dress in a breathable viscose blend.",
+    "highlights": [
+      "Breathable viscose",
+      "Knee length",
+      "Side pockets"
+    ],
+    "featured": false
+  },
+  {
+    "id": 18,
+    "name": "Wool Beanie & Scarf Set",
+    "brand": "NorthKnit",
+    "category": "Fashion",
+    "price": 699,
+    "original_price": 1099,
+    "rating": 4.5,
+    "reviews": 1209,
+    "stock": 7,
+    "image": "images/products/18-fashion.svg",
+    "description": "Matching knitted beanie and scarf to keep you warm all winter.",
+    "highlights": [
+      "Soft wool blend",
+      "Matching set",
+      "One size fits most"
+    ],
+    "featured": false
+  },
+  {
+    "id": 19,
+    "name": "Canvas Daypack Backpack",
+    "brand": "TrekMate",
+    "category": "Fashion",
+    "price": 1699,
+    "original_price": 2399,
+    "rating": 4.7,
+    "reviews": 437,
+    "stock": 10,
+    "image": "images/products/19-fashion.svg",
+    "description": "Durable 22L canvas backpack with a padded 15-inch laptop sleeve.",
+    "highlights": [
+      "22L capacity",
+      "Padded laptop sleeve",
+      "Water-resistant coating"
+    ],
+    "featured": false
+  },
+  {
+    "id": 20,
+    "name": "Classic Baseball Cap",
+    "brand": "SunVista",
+    "category": "Fashion",
+    "price": 399,
+    "original_price": 699,
+    "rating": 4.1,
+    "reviews": 1518,
+    "stock": 29,
+    "image": "images/products/20-fashion.svg",
+    "description": "Adjustable cotton cap with a pre-curved brim.",
+    "highlights": [
+      "100% cotton",
+      "Adjustable strap",
+      "Pre-curved brim"
+    ],
+    "featured": false
+  },
+  {
+    "id": 21,
+    "name": "Non-Stick Cookware Set (5 pcs)",
+    "brand": "ChefMate",
+    "category": "Home & Kitchen",
+    "price": 2999,
+    "original_price": 4499,
+    "rating": 4.2,
+    "reviews": 882,
+    "stock": 15,
+    "image": "images/products/21-home-kitchen.svg",
+    "description": "Induction-compatible non-stick set with a kadai, fry pan and tawa.",
+    "highlights": [
+      "Induction compatible",
+      "PFOA-free coating",
+      "Cool-touch handles"
+    ],
+    "featured": false
+  },
+  {
+    "id": 22,
+    "name": "Electric Kettle 1.8L",
+    "brand": "BoilWell",
+    "category": "Home & Kitchen",
+    "price": 999,
+    "original_price": 1499,
+    "rating": 4.1,
+    "reviews": 316,
+    "stock": 47,
+    "image": "images/products/22-home-kitchen.svg",
+    "description": "Stainless-steel kettle with auto shut-off and boil-dry protection.",
+    "highlights": [
+      "1.8L capacity",
+      "Auto shut-off",
+      "1500W rapid boil"
+    ],
+    "featured": false
+  },
+  {
+    "id": 23,
+    "name": "Digital Air Fryer 4L",
+    "brand": "CrispAir",
+    "category": "Home & Kitchen",
+    "price": 5499,
+    "original_price": 7499,
+    "rating": 4.5,
+    "reviews": 2211,
+    "stock": 43,
+    "image": "images/products/23-home-kitchen.svg",
+    "description": "Cook crispy meals with up to 90% less oil using rapid air technology.",
+    "highlights": [
+      "4L basket",
+      "8 preset menus",
+      "Digital touch controls"
+    ],
+    "featured": true
+  },
+  {
+    "id": 24,
+    "name": "Memory Foam Pillow",
+    "brand": "DreamRest",
+    "category": "Home & Kitchen",
+    "price": 1199,
+    "original_price": 1799,
+    "rating": 4.1,
+    "reviews": 1917,
+    "stock": 51,
+    "image": "images/products/24-home-kitchen.svg",
+    "description": "Contoured memory foam pillow that supports your neck and shoulders.",
+    "highlights": [
+      "Contoured design",
+      "Removable cover",
+      "Hypoallergenic"
+    ],
+    "featured": false
+  },
+  {
+    "id": 25,
+    "name": "LED Desk Lamp",
+    "brand": "Brightly",
+    "category": "Home & Kitchen",
+    "price": 899,
+    "original_price": 1399,
+    "rating": 4.1,
+    "reviews": 2305,
+    "stock": 29,
+    "image": "images/products/25-home-kitchen.svg",
+    "description": "Eye-care desk lamp with 3 colour modes and 5 brightness levels.",
+    "highlights": [
+      "3 colour temperatures",
+      "Touch dimmer",
+      "USB powered"
+    ],
+    "featured": false
+  },
+  {
+    "id": 26,
+    "name": "Insulated Steel Water Bottle",
+    "brand": "HydroKeep",
+    "category": "Home & Kitchen",
+    "price": 499,
+    "original_price": 799,
+    "rating": 4.6,
+    "reviews": 253,
+    "stock": 19,
+    "image": "images/products/26-home-kitchen.svg",
+    "description": "Double-wall vacuum bottle keeps drinks cold for 24h or hot for 12h.",
+    "highlights": [
+      "750ml capacity",
+      "24h cold / 12h hot",
+      "Leak-proof lid"
+    ],
+    "featured": true
+  },
+  {
+    "id": 27,
+    "name": "Ceramic Dinner Set (18 pcs)",
+    "brand": "TableCraft",
+    "category": "Home & Kitchen",
+    "price": 2499,
+    "original_price": 3799,
+    "rating": 4.7,
+    "reviews": 1316,
+    "stock": 19,
+    "image": "images/products/27-home-kitchen.svg",
+    "description": "Elegant ceramic dinner set for six, microwave and dishwasher safe.",
+    "highlights": [
+      "Service for 6",
+      "Microwave safe",
+      "Dishwasher safe"
+    ],
+    "featured": false
+  },
+  {
+    "id": 28,
+    "name": "Robot Vacuum Cleaner",
+    "brand": "SweepBot",
+    "category": "Home & Kitchen",
+    "price": 14999,
+    "original_price": 19999,
+    "rating": 4.1,
+    "reviews": 888,
+    "stock": 0,
+    "image": "images/products/28-home-kitchen.svg",
+    "description": "Smart robot vacuum with app control, mapping and 2700Pa suction.",
+    "highlights": [
+      "2700Pa suction",
+      "App and voice control",
+      "Auto-recharge"
+    ],
+    "featured": false
+  },
+  {
+    "id": 29,
+    "name": "Aroma Diffuser",
+    "brand": "ZenMist",
+    "category": "Home & Kitchen",
+    "price": 1299,
+    "original_price": 1899,
+    "rating": 4.8,
+    "reviews": 1312,
+    "stock": 41,
+    "image": "images/products/29-home-kitchen.svg",
+    "description": "Ultrasonic diffuser with mood lighting and auto shut-off.",
+    "highlights": [
+      "300ml tank",
+      "7 LED colours",
+      "Whisper-quiet"
+    ],
+    "featured": false
+  },
+  {
+    "id": 30,
+    "name": "Cotton Bedsheet Set (King)",
+    "brand": "LinenLane",
+    "category": "Home & Kitchen",
+    "price": 1499,
+    "original_price": 2299,
+    "rating": 4.5,
+    "reviews": 1644,
+    "stock": 18,
+    "image": "images/products/30-home-kitchen.svg",
+    "description": "300-thread-count cotton bedsheet with two matching pillow covers.",
+    "highlights": [
+      "300 thread count",
+      "King size",
+      "Fade resistant"
+    ],
+    "featured": false
+  },
+  {
+    "id": 31,
+    "name": "The Art of Clean Code",
+    "brand": "Maya Iyer",
+    "category": "Books",
+    "price": 599,
+    "original_price": 799,
+    "rating": 4.3,
+    "reviews": 1108,
+    "stock": 46,
+    "image": "images/products/31-books.svg",
+    "description": "A practical guide to writing readable, maintainable software.",
+    "highlights": [
+      "320 pages",
+      "Paperback",
+      "Real-world examples"
+    ],
+    "featured": true
+  },
+  {
+    "id": 32,
+    "name": "Data Science from Scratch, Illustrated",
+    "brand": "Arjun Rao",
+    "category": "Books",
+    "price": 749,
+    "original_price": 999,
+    "rating": 4.1,
+    "reviews": 2323,
+    "stock": 13,
+    "image": "images/products/32-books.svg",
+    "description": "Learn data science fundamentals with visual explanations and code.",
+    "highlights": [
+      "400 pages",
+      "Full-colour illustrations",
+      "Python examples"
+    ],
+    "featured": false
+  },
+  {
+    "id": 33,
+    "name": "Midnight in Monsoon",
+    "brand": "Kavya Menon",
+    "category": "Books",
+    "price": 349,
+    "original_price": 499,
+    "rating": 4.1,
+    "reviews": 1778,
+    "stock": 39,
+    "image": "images/products/33-books.svg",
+    "description": "A gripping literary novel set in a rain-soaked coastal town.",
+    "highlights": [
+      "288 pages",
+      "Paperback",
+      "Fiction"
+    ],
+    "featured": false
+  },
+  {
+    "id": 34,
+    "name": "The Startup Playbook",
+    "brand": "Rohan Mehta",
+    "category": "Books",
+    "price": 449,
+    "original_price": 649,
+    "rating": 4.2,
+    "reviews": 922,
+    "stock": 42,
+    "image": "images/products/34-books.svg",
+    "description": "Lessons, frameworks and checklists from founders who built from zero.",
+    "highlights": [
+      "256 pages",
+      "Business",
+      "Actionable frameworks"
+    ],
+    "featured": false
+  },
+  {
+    "id": 35,
+    "name": "Mindful Mornings",
+    "brand": "Sana Qureshi",
+    "category": "Books",
+    "price": 299,
+    "original_price": 449,
+    "rating": 4.4,
+    "reviews": 396,
+    "stock": 13,
+    "image": "images/products/35-books.svg",
+    "description": "A 30-day journal of routines for a calmer, more focused day.",
+    "highlights": [
+      "Guided journal",
+      "30-day plan",
+      "Self-help"
+    ],
+    "featured": false
+  },
+  {
+    "id": 36,
+    "name": "World History in 100 Maps",
+    "brand": "Dr. Leena Thomas",
+    "category": "Books",
+    "price": 899,
+    "original_price": 1299,
+    "rating": 4.7,
+    "reviews": 650,
+    "stock": 2,
+    "image": "images/products/36-books.svg",
+    "description": "Major turning points of world history told through 100 original maps.",
+    "highlights": [
+      "Hardcover",
+      "100 colour maps",
+      "History"
+    ],
+    "featured": false
+  },
+  {
+    "id": 37,
+    "name": "Everyday Cooking: 100 Easy Recipes",
+    "brand": "Chef Anand Pillai",
+    "category": "Books",
+    "price": 499,
+    "original_price": 699,
+    "rating": 4.0,
+    "reviews": 1753,
+    "stock": 45,
+    "image": "images/products/37-books.svg",
+    "description": "Quick, delicious weeknight recipes with simple pantry ingredients.",
+    "highlights": [
+      "100 recipes",
+      "Step-by-step photos",
+      "Cookbook"
+    ],
+    "featured": false
+  },
+  {
+    "id": 38,
+    "name": "Python for Everyone Workbook",
+    "brand": "Neha Kapoor",
+    "category": "Books",
+    "price": 549,
+    "original_price": 799,
+    "rating": 3.9,
+    "reviews": 1587,
+    "stock": 43,
+    "image": "images/products/38-books.svg",
+    "description": "Hands-on exercises that take you from your first print() to real projects.",
+    "highlights": [
+      "150+ exercises",
+      "Solutions included",
+      "Beginner friendly"
+    ],
+    "featured": false
+  },
+  {
+    "id": 39,
+    "name": "The Last Lighthouse",
+    "brand": "Vikram Desai",
+    "category": "Books",
+    "price": 329,
+    "original_price": 479,
+    "rating": 4.9,
+    "reviews": 2191,
+    "stock": 43,
+    "image": "images/products/39-books.svg",
+    "description": "A fast-paced thriller about a keeper who knows too much.",
+    "highlights": [
+      "352 pages",
+      "Paperback",
+      "Thriller"
+    ],
+    "featured": false
+  },
+  {
+    "id": 40,
+    "name": "Kids' Science Experiments",
+    "brand": "Dr. Priya Nair",
+    "category": "Books",
+    "price": 399,
+    "original_price": 599,
+    "rating": 4.9,
+    "reviews": 71,
+    "stock": 21,
+    "image": "images/products/40-books.svg",
+    "description": "50 safe, fun experiments kids can do at home with everyday items.",
+    "highlights": [
+      "50 experiments",
+      "Ages 7-12",
+      "Illustrated"
+    ],
+    "featured": false
+  },
+  {
+    "id": 41,
+    "name": "Non-Slip Yoga Mat (6mm)",
+    "brand": "FlexFit",
+    "category": "Sports & Fitness",
+    "price": 799,
+    "original_price": 1299,
+    "rating": 4.6,
+    "reviews": 2223,
+    "stock": 48,
+    "image": "images/products/41-sports-fitness.svg",
+    "description": "Extra-thick, non-slip mat with a carry strap for home or studio.",
+    "highlights": [
+      "6mm cushioning",
+      "Non-slip texture",
+      "Carry strap included"
+    ],
+    "featured": true
+  },
+  {
+    "id": 42,
+    "name": "Adjustable Dumbbell Set (20kg)",
+    "brand": "IronPeak",
+    "category": "Sports & Fitness",
+    "price": 3999,
+    "original_price": 5499,
+    "rating": 4.1,
+    "reviews": 1417,
+    "stock": 53,
+    "image": "images/products/42-sports-fitness.svg",
+    "description": "Space-saving adjustable dumbbells with a secure locking collar.",
+    "highlights": [
+      "Adjustable up to 20kg",
+      "Anti-roll design",
+      "Chrome handles"
+    ],
+    "featured": false
+  },
+  {
+    "id": 43,
+    "name": "Resistance Bands Set (5 pcs)",
+    "brand": "FlexFit",
+    "category": "Sports & Fitness",
+    "price": 499,
+    "original_price": 899,
+    "rating": 4.1,
+    "reviews": 671,
+    "stock": 12,
+    "image": "images/products/43-sports-fitness.svg",
+    "description": "Five latex bands in graded resistance levels with a carry bag.",
+    "highlights": [
+      "5 resistance levels",
+      "Natural latex",
+      "Carry bag included"
+    ],
+    "featured": false
+  },
+  {
+    "id": 44,
+    "name": "Kashmir Willow Cricket Bat",
+    "brand": "StrikeZone",
+    "category": "Sports & Fitness",
+    "price": 2299,
+    "original_price": 3199,
+    "rating": 4.8,
+    "reviews": 1102,
+    "stock": 2,
+    "image": "images/products/44-sports-fitness.svg",
+    "description": "Hand-selected Kashmir willow bat with a balanced pick-up.",
+    "highlights": [
+      "Grade-A willow",
+      "Short handle",
+      "Anti-scuff sheet"
+    ],
+    "featured": false
+  },
+  {
+    "id": 45,
+    "name": "Match Football (Size 5)",
+    "brand": "GoalPro",
+    "category": "Sports & Fitness",
+    "price": 899,
+    "original_price": 1399,
+    "rating": 4.6,
+    "reviews": 2103,
+    "stock": 37,
+    "image": "images/products/45-sports-fitness.svg",
+    "description": "Machine-stitched size 5 football with a durable PU cover.",
+    "highlights": [
+      "Size 5",
+      "Durable PU cover",
+      "Butyl bladder"
+    ],
+    "featured": false
+  },
+  {
+    "id": 46,
+    "name": "Badminton Racket Pair",
+    "brand": "SmashTech",
+    "category": "Sports & Fitness",
+    "price": 1199,
+    "original_price": 1799,
+    "rating": 4.8,
+    "reviews": 1246,
+    "stock": 11,
+    "image": "images/products/46-sports-fitness.svg",
+    "description": "Graphite-shaft rackets with two shuttlecocks and a carry cover.",
+    "highlights": [
+      "Graphite shaft",
+      "Pair of 2",
+      "Includes shuttles"
+    ],
+    "featured": false
+  },
+  {
+    "id": 47,
+    "name": "Speed Skipping Rope",
+    "brand": "JumpIt",
+    "category": "Sports & Fitness",
+    "price": 249,
+    "original_price": 449,
+    "rating": 4.5,
+    "reviews": 838,
+    "stock": 58,
+    "image": "images/products/47-sports-fitness.svg",
+    "description": "Tangle-free adjustable rope with ball bearings for smooth rotation.",
+    "highlights": [
+      "Adjustable length",
+      "Ball-bearing handles",
+      "Tangle free"
+    ],
+    "featured": false
+  },
+  {
+    "id": 48,
+    "name": "Cycling Helmet",
+    "brand": "RideSafe",
+    "category": "Sports & Fitness",
+    "price": 1499,
+    "original_price": 2199,
+    "rating": 4.2,
+    "reviews": 685,
+    "stock": 14,
+    "image": "images/products/48-sports-fitness.svg",
+    "description": "Lightweight in-mould helmet with 18 vents and an adjustable fit dial.",
+    "highlights": [
+      "18 ventilation ports",
+      "Fit-dial adjustment",
+      "Lightweight 280g"
+    ],
+    "featured": false
+  },
+  {
+    "id": 49,
+    "name": "Gym Duffel Bag",
+    "brand": "TrekMate",
+    "category": "Sports & Fitness",
+    "price": 1299,
+    "original_price": 1899,
+    "rating": 4.8,
+    "reviews": 2196,
+    "stock": 39,
+    "image": "images/products/49-sports-fitness.svg",
+    "description": "Roomy gym bag with a separate shoe compartment and wet pocket.",
+    "highlights": [
+      "35L capacity",
+      "Shoe compartment",
+      "Wet-clothes pocket"
+    ],
+    "featured": false
+  },
+  {
+    "id": 50,
+    "name": "Protein Shaker Bottle",
+    "brand": "HydroKeep",
+    "category": "Sports & Fitness",
+    "price": 349,
+    "original_price": 599,
+    "rating": 4.5,
+    "reviews": 2025,
+    "stock": 5,
+    "image": "images/products/50-sports-fitness.svg",
+    "description": "700ml leak-proof shaker with a mixing ball and measuring scale.",
+    "highlights": [
+      "700ml capacity",
+      "Leak-proof lid",
+      "BPA free"
+    ],
+    "featured": false
+  }
+]

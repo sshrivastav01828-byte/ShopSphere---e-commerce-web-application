@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Your Cart{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+  <h1 class="h3 fw-bold mb-4"><i class="bi bi-cart3 me-2"></i>Shopping Cart</h1>
+
+  <div id="cart-loading" class="text-center py-5 text-muted">
+    <div class="spinner-border" role="status"><span class="visually-hidden">Loading…</span></div>
+  </div>
+
+  <div id="cart-empty" class="text-center py-5" hidden>
+    <i class="bi bi-cart-x display-1 text-muted"></i>
+    <h2 class="h4 mt-3">Your cart is empty</h2>
+    <p class="text-muted">Looks like you haven't added anything yet.</p>
+    <a href="{{ url_for('products') }}" class="btn btn-primary btn-lg">Start shopping</a>
+  </div>
+
+  <div id="cart-content" class="row g-4" hidden>
+    <div class="col-lg-8">
+      <div id="cart-notice" class="alert alert-warning" hidden></div>
+      <div class="card border-0 shadow-sm">
+        <ul class="list-group list-group-flush" id="cart-items"></ul>
+      </div>
+      <div class="d-flex justify-content-between mt-3">
+        <a href="{{ url_for('products') }}" class="btn btn-outline-primary"><i class="bi bi-arrow-left me-1"></i>Continue shopping</a>
+        <button class="btn btn-outline-danger" type="button" id="clear-cart"><i class="bi bi-trash me-1"></i>Clear cart</button>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card border-0 shadow-sm ss-summary">
+        <div class="card-body">
+          <h2 class="h5 fw-bold mb-3">Order summary</h2>
+          <dl class="row mb-0 small">
+            <dt class="col-6 fw-normal">Subtotal (<span id="sum-count">0</span> items)</dt><dd class="col-6 text-end" id="sum-subtotal"></dd>
+            <dt class="col-6 fw-normal">Shipping</dt><dd class="col-6 text-end" id="sum-shipping"></dd>
+            <dt class="col-6 fw-normal">GST ({{ STORE.tax_percent }}%)</dt><dd class="col-6 text-end" id="sum-tax"></dd>
+          </dl>
+          <hr>
+          <div class="d-flex justify-content-between fs-5 fw-bold"><span>Total</span><span id="sum-total"></span></div>
+          <div class="small text-success mt-2" id="ship-hint"></div>
+          <a href="{{ url_for('checkout') }}" class="btn btn-warning btn-lg w-100 mt-3">Proceed to checkout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/cart.js') }}"></script>
+{% endblock %}

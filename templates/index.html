@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% from "_macros.html" import product_card %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="ss-hero text-white">
+  <div class="container py-5">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6">
+        <span class="badge bg-warning text-dark mb-3">Free delivery over {{ STORE.currency }}{{ STORE.free_shipping_threshold }}</span>
+        <h1 class="display-4 fw-bold">Everything you need, <span class="text-warning">in one sphere.</span></h1>
+        <p class="lead opacity-75">Discover 50 hand-picked products across electronics, fashion, home &amp; kitchen, books and fitness.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="{{ url_for('products') }}" class="btn btn-warning btn-lg">Shop now <i class="bi bi-arrow-right"></i></a>
+          <a href="{{ url_for('about') }}" class="btn btn-outline-light btn-lg">About us</a>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="{{ url_for('static', filename='images/hero.svg') }}" alt="ShopSphere shopping bag" class="img-fluid rounded-4 shadow-lg" style="max-height: 340px;" width="800" height="600">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="h4 fw-bold mb-3">Shop by category</h2>
+  <div class="row g-3">
+    {% for c in ALL_CATEGORIES %}
+      <div class="col-6 col-md-4 col-lg">
+        <a href="{{ url_for('products', category=c) }}" class="ss-cat text-decoration-none ss-cat-{{ c|slug }}">
+          <i class="bi {{ {'Electronics': 'bi-headphones', 'Fashion': 'bi-handbag', 'Home & Kitchen': 'bi-house-heart', 'Books': 'bi-book', 'Sports & Fitness': 'bi-bicycle'}[c] }} fs-1"></i>
+          <div class="fw-semibold mt-2">{{ c }}</div>
+          <div class="small opacity-75">{{ counts[c] }} products</div>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="d-flex justify-content-between align-items-end mb-3">
+    <h2 class="h4 fw-bold mb-0">Featured products</h2>
+    <a href="{{ url_for('products') }}" class="text-decoration-none">View all <i class="bi bi-arrow-right"></i></a>
+  </div>
+  <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-4">
+    {% for p in featured %}<div class="col">{{ product_card(p) }}</div>{% endfor %}
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="ss-deal-banner rounded-4 p-4 p-md-5 text-white mb-4">
+    <h2 class="fw-bold mb-1"><i class="bi bi-lightning-charge-fill text-warning"></i> Top deals</h2>
+    <p class="mb-0 opacity-75">The biggest discounts in the store right now.</p>
+  </div>
+  <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-4">
+    {% for p in deals %}<div class="col">{{ product_card(p) }}</div>{% endfor %}
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="row g-3 text-center">
+    <div class="col-6 col-lg-3"><div class="ss-perk"><i class="bi bi-truck fs-2 text-primary"></i><div class="fw-semibold">Fast delivery</div><div class="small text-muted">Ships in 5 days</div></div></div>
+    <div class="col-6 col-lg-3"><div class="ss-perk"><i class="bi bi-arrow-repeat fs-2 text-primary"></i><div class="fw-semibold">Easy returns</div><div class="small text-muted">7-day return window</div></div></div>
+    <div class="col-6 col-lg-3"><div class="ss-perk"><i class="bi bi-shield-check fs-2 text-primary"></i><div class="fw-semibold">Secure checkout</div><div class="small text-muted">Your data stays private</div></div></div>
+    <div class="col-6 col-lg-3"><div class="ss-perk"><i class="bi bi-headset fs-2 text-primary"></i><div class="fw-semibold">Friendly support</div><div class="small text-muted">We're here to help</div></div></div>
+  </div>
+</section>
+{% endblock %}
